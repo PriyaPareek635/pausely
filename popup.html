@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Micro Break Reminder</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Micro Break</h1>
+      <p class="subtitle">Gentle wellness reminders</p>
+    </header>
+
+    <div class="toggle-section">
+      <span class="toggle-label">Reminders</span>
+      <label class="toggle">
+        <input type="checkbox" id="enableToggle" checked>
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <div class="interval-section">
+      <label for="intervalSlider">Remind every</label>
+      <div class="slider-container">
+        <input type="range" id="intervalSlider" min="15" max="60" step="5" value="25">
+        <span id="intervalValue" class="interval-value">25 min</span>
+      </div>
+    </div>
+
+    <div class="status-section">
+      <div class="status-item">
+        <span class="status-label">Next reminder</span>
+        <span id="nextReminder" class="status-value">--</span>
+      </div>
+    </div>
+
+    <div class="stats-section">
+      <div class="stat">
+        <span class="stat-value" id="completedCount">0</span>
+        <span class="stat-label">Completed</span>
+      </div>
+      <div class="stat">
+        <span class="stat-value" id="snoozedCount">0</span>
+        <span class="stat-label">Snoozed</span>
+      </div>
+    </div>
+
+    <button id="testBtn" class="test-btn">Test Reminder</button>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
